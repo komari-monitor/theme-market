@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-26T01:40:28.792Z",
+  "updated_at": "2026-12-01T14:08:31.741Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -519,6 +519,17 @@
       "preview": "https://raw.githubusercontent.com/Liebesfreud/Komari-Material/main/docs/preview.png",
       "download": "https://github.com/Liebesfreud/Komari-Material/releases/download/release-v1.5.3/komari-theme-material-build-9ee7148.zip",
       "sha256": "81d9e18e5499bebf3075ea9b1866dada6cfb403dba1c5a4f8fe5c711e885fd9d"
+    },
+    {
+      "name": "Midnight Observatory",
+      "short": "midnight-observatory",
+      "description": "A midnight-glass observatory theme for Komari Monitor — hero fleet signal, live leaderboard, starfield background, alert thresholds, Vietnamese/English. No build step, single static page.",
+      "version": "1.3.9",
+      "author": "danhthanh4182",
+      "url": "https://github.com/danhthanh4182/komari-theme-midnight-observatory",
+      "preview": "https://raw.githubusercontent.com/danhthanh4182/komari-theme-midnight-observatory/main/preview.png",
+      "download": "https://github.com/danhthanh4182/komari-theme-midnight-observatory/releases/download/v1.3.9/midnight-observatory-v1.3.9.zip",
+      "sha256": "f5d30d91bb4a0176c25599d5e9b9c1b5bdb23e7497e1e33f620728e473a8ee04"
     },
     {
       "name": "初音未来 · Miku39",
