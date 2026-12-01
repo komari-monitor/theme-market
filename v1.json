@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T14:08:31.741Z",
+  "updated_at": "2026-12-01T14:44:01.871Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -127,12 +127,12 @@
       "name": "Btop Minimal",
       "short": "btop-minimal",
       "description": "A minimal btop-inspired Komari monitor theme.",
-      "version": "1.6.6",
+      "version": "1.6.21",
       "author": "Tao",
       "url": "https://github.com/yt1988/komari-btop-minimal",
       "preview": "https://raw.githubusercontent.com/yt1988/komari-btop-minimal/master/preview.png",
-      "download": "https://github.com/yt1988/komari-btop-minimal/releases/download/v1.6.6/komari-btop-minimal.zip",
-      "sha256": "928876b246fc6d8f78534aea6740d61fb92714973343688dca3ca914d15a2bc8"
+      "download": "https://github.com/yt1988/komari-btop-minimal/releases/download/v1.6.21/komari-btop-minimal.zip",
+      "sha256": "ae2d27cdb7637d13dedf251ab6c6a05c879daf159bb10b888bd69228f743dcfa"
     },
     {
       "name": "btop++ 极客终端",
@@ -233,12 +233,12 @@
       "name": "Glassmorphism Enhanced",
       "short": "Enhanced",
       "description": "Glassmorphism Enhanced with three-network latency/loss panels and automatic globe arcs",
-      "version": "1.2.1",
+      "version": "1.3.22",
       "author": "casiuna",
       "url": "https://github.com/casiuna/Glassmorphism-Enhanced",
       "preview": "https://raw.githubusercontent.com/casiuna/Glassmorphism-Enhanced/main/docs/preview.png",
-      "download": "https://github.com/casiuna/Glassmorphism-Enhanced/releases/download/v1.2.1/komari-theme-Glassmorphism-build-0332d5f.zip",
-      "sha256": "54ef15efe37707109ce721ed22608745a575b3683038951b02b05d1724d3ff17"
+      "download": "https://github.com/casiuna/Glassmorphism-Enhanced/releases/download/v1.3.22/Glassmorphism-Enhanced-v1.3.22.zip",
+      "sha256": "f2e0f4d125705c3d76abcbf95fcb67a4e7dff9a1d5be7cbcb44e6b3446b10cde"
     },
     {
       "name": "Komari Glass",
@@ -438,12 +438,12 @@
       "name": "Komari Observatory",
       "short": "LeoNetLab",
       "description": "A soft, responsive observatory theme for Komari with live telemetry, globe and Ping analytics.",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "author": "LeoNetLab",
       "url": "https://github.com/LeonR-92/komari-theme-leonetlab",
       "preview": "https://raw.githubusercontent.com/LeonR-92/komari-theme-leonetlab/main/docs/preview.png",
-      "download": "https://github.com/LeonR-92/komari-theme-leonetlab/releases/download/v1.6.1/komari-theme-leonetlab-build-v1.6.1.zip",
-      "sha256": "9a187c7c9290495e194f6afd43b581f259a24fa33cc78b8370726647e8044494"
+      "download": "https://github.com/LeonR-92/komari-theme-leonetlab/releases/download/v1.6.2/komari-theme-leonetlab-build-v1.6.2.zip",
+      "sha256": "6d3330b7b56fa557a9f6adcb1693fd2f0550918f3eca5e24f96128cd3e08a395"
     },
     {
       "name": "Komari Theme Light",
@@ -502,12 +502,12 @@
       "name": "Komari-Theme-LuminaPlus",
       "short": "LuminaPlus",
       "description": "Komari-Theme-LuminaPlus",
-      "version": "1.3.7",
+      "version": "1.3.8",
       "author": "shark&shanyang",
       "url": "https://github.com/shanyang242/Komari-Theme-LuminaPlus",
       "preview": "https://raw.githubusercontent.com/shanyang242/Komari-Theme-LuminaPlus/refs/heads/main/docs/images/v1.1.9/overview-large-card-solid.png",
-      "download": "https://github.com/shanyang242/Komari-Theme-LuminaPlus/releases/download/v1.3.7/Komari-Theme-LuminaPlus-v1.3.7.zip",
-      "sha256": "d426d3d5b03c6ddd25f4899703c2e7564cb966455d2de485adbf2b895e727a5d"
+      "download": "https://github.com/shanyang242/Komari-Theme-LuminaPlus/releases/download/v1.3.8/Komari-Theme-LuminaPlus-v1.3.8.zip",
+      "sha256": "f81867a3f2784bf44f201c5c5aad673a455cafb55b96998d831f8644b2a150c1"
     },
     {
       "name": "Komari Material",
@@ -524,12 +524,12 @@
       "name": "Midnight Observatory",
       "short": "midnight-observatory",
       "description": "A midnight-glass observatory theme for Komari Monitor — hero fleet signal, live leaderboard, starfield background, alert thresholds, Vietnamese/English. No build step, single static page.",
-      "version": "1.3.9",
+      "version": "1.3.11",
       "author": "danhthanh4182",
       "url": "https://github.com/danhthanh4182/komari-theme-midnight-observatory",
       "preview": "https://raw.githubusercontent.com/danhthanh4182/komari-theme-midnight-observatory/main/preview.png",
-      "download": "https://github.com/danhthanh4182/komari-theme-midnight-observatory/releases/download/v1.3.9/midnight-observatory-v1.3.9.zip",
-      "sha256": "f5d30d91bb4a0176c25599d5e9b9c1b5bdb23e7497e1e33f620728e473a8ee04"
+      "download": "https://github.com/danhthanh4182/komari-theme-midnight-observatory/releases/download/v1.3.11/midnight-observatory-v1.3.11.zip",
+      "sha256": "c15d45e0d12d780f74f97f61abfff096f5841ef80726d4a935da98a84be5aa3a"
     },
     {
       "name": "初音未来 · Miku39",
@@ -787,12 +787,12 @@
       "name": "Komari-Theme-SAO",
       "short": "SAO",
       "description": "Komari Theme SAO Edition",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "author": "WAOR",
       "url": "https://github.com/WAOR/Komari-Theme-SAO",
       "preview": "https://raw.githubusercontent.com/WAOR/Komari-Theme-SAO/main/preview.png",
-      "download": "https://github.com/WAOR/Komari-Theme-SAO/releases/download/v2.5.0/Komari-Theme-SAO-v2.5.0.zip",
-      "sha256": "aba1674d620bc26059a4196032510b74c94ebde166f37e65cbf3dbddf1aee381"
+      "download": "https://github.com/WAOR/Komari-Theme-SAO/releases/download/v2.5.1/Komari-Theme-SAO-v2.5.1.zip",
+      "sha256": "72c140d80ff51e57bc7e8ede6d6a7ad339d8b7441fb74fa42fba7c1bb033fe66"
     },
     {
       "name": "ServerSentry Komari",
