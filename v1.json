@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T14:44:01.871Z",
+  "updated_at": "2026-12-01T16:21:02.379Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -700,6 +700,17 @@
       "preview": "https://raw.githubusercontent.com/with5/komari-theme-omarchy/main/preview.png",
       "download": "https://github.com/with5/komari-theme-omarchy/releases/download/v1.0.4/omarchy.zip",
       "sha256": "12b4eed3ada4da4d8aa7cd4d8dd97c1bef589492cb24f5cc6e184bac246a6ead"
+    },
+    {
+      "name": "Pane",
+      "short": "pane",
+      "description": "基于 Solid Glass 设计系统的厚重烟熏玻璃风格 Komari 监控主题 / A Solid Glass theme for Komari Monitor",
+      "version": "1.0.4",
+      "author": "Prstra",
+      "url": "https://github.com/PRSSTRA/komari-theme-pane",
+      "preview": "https://raw.githubusercontent.com/PRSSTRA/komari-theme-pane/main/preview.png",
+      "download": "https://github.com/PRSSTRA/komari-theme-pane/releases/download/v1.0.4/komari-theme-pane-1.0.4.zip",
+      "sha256": "eb8966ee7a0663a4e50846b1c38f9b0f781d82c4865f2a9e1f116a2972f9cb42"
     },
     {
       "name": {
