@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T14:44:01.871Z",
+  "updated_at": "2026-12-05T15:07:52.649Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -294,6 +294,17 @@
       "preview": "https://raw.githubusercontent.com/TonyStarkJr2021/komari-theme-Gloria-Universe/main/preview.png",
       "download": "https://github.com/TonyStarkJr2021/komari-theme-Gloria-Universe/releases/download/v1.5.8/komari-theme-Gloria-Universe-v1.5.8-a7291b8.zip",
       "sha256": "9d5db8016d50c356f371077c6c5b300ae105065aba8c6e377f2d1e6e382c14ff"
+    },
+    {
+      "name": "字景 · Glyphscape",
+      "short": "glyphscape",
+      "description": "字符场景主题：锦鲤/幽灵双场景、点阵地球仪、延迟色块与双币折算，支持简繁英三语。移植自 Ethan2258/monitor-theme-Glyphscape。 / ASCII-scene theme for Komari: koi pond and wraith realm, a dotted globe, latency strips and dual-currency costs.",
+      "version": "1.0.0",
+      "author": "baranwang",
+      "url": "https://github.com/baranwang/komari-theme-glyphscape",
+      "preview": "https://raw.githubusercontent.com/baranwang/komari-theme-glyphscape/main/preview.png",
+      "download": "https://github.com/baranwang/komari-theme-glyphscape/releases/download/v1.0.0/komari-theme-glyphscape.zip",
+      "sha256": "f34a2f06defc168f4dd4d415aa7aa8a241521650ff50358d51f660272611419b"
     },
     {
       "name": "Horizon",
