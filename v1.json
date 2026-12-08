@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:21:02.379Z",
+  "updated_at": "2026-12-08T12:00:21.966Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -627,6 +627,17 @@
       "preview": "https://raw.githubusercontent.com/saladinxp/komari-nano-muse/refs/heads/main/preview.png",
       "download": "https://github.com/saladinxp/komari-nano-muse/releases/download/v2.1.1/nanomuse-2.1.1.zip",
       "sha256": "71a4ab54d09ba261e3cbe6c8a049cded6b595c93231bd0bfad74e9f9fe302869"
+    },
+    {
+      "name": "Nebula · 星云",
+      "short": "nebula",
+      "description": "深空玻璃质感暗色监控主题：点阵世界地图、实时带宽曲线、环形仪表与完整历史图表 / Deep-space glass dark dashboard with dot-matrix world map, live bandwidth and ring gauges.",
+      "version": "1.0.0",
+      "author": "ruruamour",
+      "url": "https://github.com/ruruamour/komari-theme-nebula",
+      "preview": "https://raw.githubusercontent.com/ruruamour/komari-theme-nebula/main/preview.png",
+      "download": "https://github.com/ruruamour/komari-theme-nebula/releases/download/v1.0.0/komari-nebula.zip",
+      "sha256": "d0574c9b280c94e718d77991f2eb99a3e2a283da018fa46446f4ab9ecc27941d"
     },
     {
       "name": "Komari Next",
