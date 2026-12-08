@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:21:02.379Z",
+  "updated_at": "2026-12-08T11:59:16.631Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -731,6 +731,17 @@
       "preview": "https://raw.githubusercontent.com/woodchen-ink/komari-paper/refs/heads/main/preview.png",
       "download": "https://github.com/woodchen-ink/komari-paper/releases/download/v26.09.14/komari-paper-v26.09.14.zip",
       "sha256": "b4b33068c61236ebae6d460c113f0a0b6bde53ee802ba34de8ded6527eb7fb2a"
+    },
+    {
+      "name": "Phosphor · 终端",
+      "short": "phosphor",
+      "description": "复古终端风监控主题：tmux 状态栏、htop 节点表、btop 面板、盲文带宽图与 neofetch 详情页 / Retro terminal dashboard with tmux bar, htop table, btop panes, braille graphs and neofetch detail view.",
+      "version": "1.0.0",
+      "author": "ruruamour",
+      "url": "https://github.com/ruruamour/komari-theme-phosphor",
+      "preview": "https://raw.githubusercontent.com/ruruamour/komari-theme-phosphor/main/preview.png",
+      "download": "https://github.com/ruruamour/komari-theme-phosphor/releases/download/v1.0.0/komari-phosphor.zip",
+      "sha256": "99ed6cf3b46f71d87aca6180f198bfb34fc1e8dc5b9b59555b36fa532823401b"
     },
     {
       "name": "Komari Theme PurCarte",
