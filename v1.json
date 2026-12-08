@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:21:02.379Z",
+  "updated_at": "2026-12-08T11:59:00.027Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -89,6 +89,17 @@
       "preview": "https://raw.githubusercontent.com/qch7/komari-theme-atri/main/preview.png",
       "download": "https://github.com/qch7/komari-theme-atri/releases/download/v1.0.3/komari-theme-ATRI-v1.0.3.zip",
       "sha256": "32f98d1784239ceac0e70818a286afcbbc9181cf51662e4a5a22dffedcc6223b"
+    },
+    {
+      "name": "Bento · 便当",
+      "short": "bento",
+      "description": "模块化便当格监控主题：分区圆角小组件、独立配色指标格、地区一键筛选、多卡 GPU 与深浅双色模式，适配 Komari 1.6.2+ / Modular bento-grid dashboard with compartmentalized metric cells, region filter, multi-GPU support & light/dark modes for Komari 1.6.2+.",
+      "version": "1.0.0",
+      "author": "ruruamour",
+      "url": "https://github.com/ruruamour/komari-theme-bento",
+      "preview": "https://raw.githubusercontent.com/ruruamour/komari-theme-bento/main/preview.png",
+      "download": "https://github.com/ruruamour/komari-theme-bento/releases/download/v1.0.0/komari-bento.zip",
+      "sha256": "4f14953742fa7c6e9764c25e96848c85d97f4e52b1ad46bf951fce48a0691c3b"
     },
     {
       "name": "komari-theme-blackwhite",
