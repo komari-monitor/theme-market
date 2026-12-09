@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:21:02.379Z",
+  "updated_at": "2026-12-09T13:18:18.336Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -305,6 +305,17 @@
       "preview": "https://raw.githubusercontent.com/Dowsion-dev/Komari-Theme-Horizon/main/preview.png",
       "download": "https://github.com/Dowsion-dev/Komari-Theme-Horizon/releases/download/v1.10.0/Komari-Theme-Horizon-v1.10.0.zip",
       "sha256": "31a3ad69ed3fb29f9f8aba591578b90bf31219c44153c60bc1f1e3e525afa684"
+    },
+    {
+      "name": "Horizon Neo",
+      "short": "horizon-neo",
+      "description": "高密度控制台风格的 Komari 主题：集群总览、节点卡片、流量周期与校准、延迟探针与丢包率、历史图表，中英双语，自定义字体与背景。A dense console-style Komari theme with cluster overview, node cards, traffic cycles, latency probes and packet loss, history charts, zh/en UI.",
+      "version": "1.10.2",
+      "author": "imrelax (based on Dowsion’s Horizon)",
+      "url": "https://github.com/imrelax/Komari-Theme-Horizon-Neo",
+      "preview": "https://raw.githubusercontent.com/imrelax/Komari-Theme-Horizon-Neo/aca827503045790bc49331298184df86012918b0/preview.png",
+      "download": "https://github.com/imrelax/Komari-Theme-Horizon-Neo/releases/download/v1.10.2/Komari-Theme-Horizon-Neo-v1.10.2.zip",
+      "sha256": "c4f92dfa3a45e5cdf4dd3becde17d3ecbb945059ba075e49043d55172ba11c8e"
     },
     {
       "name": "ServerStatus-Hotaru",
