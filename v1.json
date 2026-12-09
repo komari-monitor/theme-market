@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:21:02.379Z",
+  "updated_at": "2026-12-09T07:17:58.938Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -122,6 +122,17 @@
       "preview": "https://raw.githubusercontent.com/jujiunofly/komari-theme-Bocchi/main/preview.png",
       "download": "https://github.com/jujiunofly/komari-theme-Bocchi/releases/download/v1.0.0/komari-theme-Bocchi-v1.0.0-1009660.zip",
       "sha256": "a0d1a576a7a728480e5fc4ff50015958f40ef88052e992297883cfdab19f2224"
+    },
+    {
+      "name": "komari-btop",
+      "short": "btop-char",
+      "description": "btop++ 风格的全字符监控看板：十字框线面板、盲文点阵波形、分段量表与热键状态栏，含 fleet / monitor / details 三个视图。 / A btop++-style dashboard built entirely from monospace characters, with fleet, monitor and details views.",
+      "version": "1.1.1",
+      "author": "jynn77",
+      "url": "https://github.com/jynn77/komari-btop",
+      "preview": "https://raw.githubusercontent.com/jynn77/komari-btop/main/preview.png",
+      "download": "https://github.com/jynn77/komari-btop/releases/download/v1.1.1/komari-btop-char-theme.zip",
+      "sha256": "a7bf39771ea9ec4d2c909c3ac36e18e528ffd17fdea1030cecec558f6f4c1b1b"
     },
     {
       "name": "Btop Minimal",
