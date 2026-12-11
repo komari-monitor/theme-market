@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:21:02.379Z",
+  "updated_at": "2026-12-11T11:27:28.054Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -444,6 +444,17 @@
       "preview": "https://raw.githubusercontent.com/LeonR-92/komari-theme-leonetlab/main/docs/preview.png",
       "download": "https://github.com/LeonR-92/komari-theme-leonetlab/releases/download/v1.6.2/komari-theme-leonetlab-build-v1.6.2.zip",
       "sha256": "6d3330b7b56fa557a9f6adcb1693fd2f0550918f3eca5e24f96128cd3e08a395"
+    },
+    {
+      "name": "Liberty City · 自由城",
+      "short": "LibertyCity",
+      "description": "GTA V / SecuroServ 风格双视觉探针主题：GTA 夜色办公室与 Atlas 浅色面板，含电影级开场、全球雷达、天基炮探针与线路历史 · by sanqixy",
+      "version": "1.2.2",
+      "author": "sanqixy",
+      "url": "https://github.com/sanqixy-sudo/komari-theme-liberty-city",
+      "preview": "https://raw.githubusercontent.com/sanqixy-sudo/komari-theme-liberty-city/main/preview.png",
+      "download": "https://github.com/sanqixy-sudo/komari-theme-liberty-city/releases/download/v1.2.2/LibertyCity-v1.2.2.zip",
+      "sha256": "6c0beb89a63e740b533158a989bd8a6ce33af33fdc50188b9dc1abaf186206a8"
     },
     {
       "name": "Komari Theme Light",
