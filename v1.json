@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:21:02.379Z",
+  "updated_at": "2026-12-12T09:55:49.818Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -596,6 +596,17 @@
       "preview": "https://raw.githubusercontent.com/svnmoe/komari-web-mochi/refs/heads/main/preview.png",
       "download": "https://github.com/svnmoe/komari-web-mochi/releases/download/v1.1.8/komari-theme-v26.06.07-aaba47f.zip",
       "sha256": "60e2f2e42ae8a8921972adeec74c5920e7501d1c6ca3a070149ecf01f7e092b4"
+    },
+    {
+      "name": "RiNG Monitor · MyGO!!!!! Night Live",
+      "short": "mygo",
+      "description": "BanG Dream! It's MyGO!!!!! 雨夜舞台主题：4K 超采样底图、三网 20 段实时脉冲探针、8 套官方角色应援配色 × 深浅双模式、详情页实时仪表摘要、极速丝滑交互。",
+      "version": "2.2.0",
+      "author": "HlONGlin",
+      "url": "https://github.com/HlONGlin/komari-theme-mygo",
+      "preview": "https://raw.githubusercontent.com/HlONGlin/komari-theme-mygo/main/preview.jpg",
+      "download": "https://github.com/HlONGlin/komari-theme-mygo/releases/download/v2.2.0/komari-theme-mygo-v2.2.0.zip",
+      "sha256": "4fd243e78cdea88f237e524b9c7976d47171b0a46617c7a92bcbe155b0db171f"
     },
     {
       "name": "Komari Naive",
