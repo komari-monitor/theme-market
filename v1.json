@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T16:21:02.379Z",
+  "updated_at": "2026-12-12T09:36:47.496Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -72,12 +72,12 @@
       "name": "Atlas",
       "short": "Atlas",
       "description": "Atlas — Komari theme with independent reset schedules and native-currency node billing",
-      "version": "0.0.10",
+      "version": "0.0.12",
       "author": "MagnetOscar",
       "url": "https://github.com/MagnetOscar/Atlas",
       "preview": "https://raw.githubusercontent.com/MagnetOscar/Atlas/personal/main/docs/preview.png",
-      "download": "https://github.com/MagnetOscar/Atlas/releases/download/atlas-v0.0.10/komari-theme-Atlas-build-ce87497.zip",
-      "sha256": "9d7dcc3fba73521dd31f312c316d07436357fe17bcdd8ea99eb408ff66e666cb"
+      "download": "https://github.com/MagnetOscar/Atlas/releases/download/atlas-v0.0.12/komari-theme-Atlas-build-2d79d7f.zip",
+      "sha256": "fb5b3f9fae876b438c98bb0327772eac65a14bbb5c2732ab14cb814de05560ed"
     },
     {
       "name": "亚托莉 · 我挚爱的服务器 / ATRI -My Dear Servers-",
@@ -127,12 +127,12 @@
       "name": "Btop Minimal",
       "short": "btop-minimal",
       "description": "A minimal btop-inspired Komari monitor theme.",
-      "version": "1.6.21",
+      "version": "1.6.23",
       "author": "Tao",
       "url": "https://github.com/yt1988/komari-btop-minimal",
       "preview": "https://raw.githubusercontent.com/yt1988/komari-btop-minimal/master/preview.png",
-      "download": "https://github.com/yt1988/komari-btop-minimal/releases/download/v1.6.21/komari-btop-minimal.zip",
-      "sha256": "ae2d27cdb7637d13dedf251ab6c6a05c879daf159bb10b888bd69228f743dcfa"
+      "download": "https://github.com/yt1988/komari-btop-minimal/releases/download/v1.6.23/komari-btop-minimal.zip",
+      "sha256": "d706bd31a8c48cfe577394bd116ed71ceb68d23498bb795bf40b9e05f0cc208c"
     },
     {
       "name": "btop++ 极客终端",
@@ -166,15 +166,15 @@
         "zh-CN": "赛博朋克命令终端主题，带 3D 地球与 HUD 风格节点卡片。",
         "en": "A cyberpunk command terminal theme with an interactive 3D globe and HUD-style node cards."
       },
-      "version": "1.5.6",
+      "version": "1.5.7",
       "author": {
         "zh-CN": "WayJam",
         "en": "WayJam"
       },
       "url": "https://github.com/wayjam/komari-theme-commander",
       "preview": "https://raw.githubusercontent.com/wayjam/komari-theme-commander/refs/heads/main/preview.png",
-      "download": "https://github.com/wayjam/komari-theme-commander/releases/download/v1.5.6/komari-theme-commander%401.5.6.zip",
-      "sha256": "a851ab842a69f0859f561773c261222795c0fb831126e9082165c1b85d07be8a"
+      "download": "https://github.com/wayjam/komari-theme-commander/releases/download/v1.5.7/komari-theme-commander%401.5.7.zip",
+      "sha256": "9a51d43b27575c0e6dc6f9ebc73a6bef6f62c29761ad2179aba6b28a8cedf95f"
     },
     {
       "name": {
@@ -222,12 +222,12 @@
       "name": "Komari Emerald Insights · 翡翠洞察",
       "short": "emerald-insights",
       "description": "现代翡翠风格全功能监控主题：集成资源概览大盘、30天在线率、IP质量与流媒体/AI解锁一览（支持查看详细评分与能力）、流量重置趋势以及节点成本与续费分析。 / Modern emerald theme featuring Resource Insights, 30-day availability, IP quality & streaming unlock overview, traffic reset trends, and VPS cost/renewal analytics.",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "author": "Chen017",
       "url": "https://github.com/Chen017/komari-theme-emerald-insights",
       "preview": "https://raw.githubusercontent.com/Chen017/komari-theme-emerald-insights/master/preview.png",
-      "download": "https://github.com/Chen017/komari-theme-emerald-insights/releases/download/v2.2.1/komari-theme-emerald-insights.zip",
-      "sha256": "c3ef8ac67f7b8510de4ace5991e8e4f0f24e002960686084aefabc499abc693d"
+      "download": "https://github.com/Chen017/komari-theme-emerald-insights/releases/download/v2.2.2/komari-theme-emerald-insights.zip",
+      "sha256": "518c84486ba7fc922d82e65906623e0c9731c6f03b466da811e89d713e10d596"
     },
     {
       "name": "Glassmorphism Enhanced",
@@ -266,12 +266,12 @@
       "name": "Komari Glassmorphism Plus",
       "short": "glassmorphism-plus",
       "description": "A customized Glassmorphism theme for Komari, based on the original theme by sanrokamlan.",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "author": "VoyagerProbe",
       "url": "https://github.com/VoyagerProbe/Glassmorphism-Plus",
       "preview": "https://raw.githubusercontent.com/VoyagerProbe/Glassmorphism-Plus/main/docs/preview.png",
-      "download": "https://github.com/VoyagerProbe/Glassmorphism-Plus/releases/download/v3.0.2/Glassmorphism-Plus-release-3.0.2.zip",
-      "sha256": "c10ca2d27f81ad8c6b28f75d7ed82a3012a4fd6411d78af0af52c18fcb0fffd0"
+      "download": "https://github.com/VoyagerProbe/Glassmorphism-Plus/releases/download/v3.0.3/Glassmorphism-Plus-release-3.0.3.zip",
+      "sha256": "bf93885eb38b226bb2755259e75177c031a5c5f12a4f07fc4fa68354e9c94bf9"
     },
     {
       "name": "Komari Glassmorphism TS",
@@ -438,12 +438,12 @@
       "name": "Komari Observatory",
       "short": "LeoNetLab",
       "description": "A soft, responsive observatory theme for Komari with live telemetry, globe and Ping analytics.",
-      "version": "1.6.2",
+      "version": "1.7.0",
       "author": "LeoNetLab",
       "url": "https://github.com/LeonR-92/komari-theme-leonetlab",
       "preview": "https://raw.githubusercontent.com/LeonR-92/komari-theme-leonetlab/main/docs/preview.png",
-      "download": "https://github.com/LeonR-92/komari-theme-leonetlab/releases/download/v1.6.2/komari-theme-leonetlab-build-v1.6.2.zip",
-      "sha256": "6d3330b7b56fa557a9f6adcb1693fd2f0550918f3eca5e24f96128cd3e08a395"
+      "download": "https://github.com/LeonR-92/komari-theme-leonetlab/releases/download/v1.7.0/komari-theme-leonetlab-build-v1.7.0.zip",
+      "sha256": "2ae8a397f37803496c39a60ec4244ebe72caac59793a9d44d75fed83c33d8d1e"
     },
     {
       "name": "Komari Theme Light",
@@ -513,12 +513,12 @@
       "name": "Komari Material",
       "short": "Material",
       "description": "A Material Design 3 theme for Komari Monitor",
-      "version": "1.5.3",
+      "version": "1.6.1",
       "author": "Liebesfreud",
       "url": "https://github.com/Liebesfreud/Komari-Material",
       "preview": "https://raw.githubusercontent.com/Liebesfreud/Komari-Material/main/docs/preview.png",
-      "download": "https://github.com/Liebesfreud/Komari-Material/releases/download/release-v1.5.3/komari-theme-material-build-9ee7148.zip",
-      "sha256": "81d9e18e5499bebf3075ea9b1866dada6cfb403dba1c5a4f8fe5c711e885fd9d"
+      "download": "https://github.com/Liebesfreud/Komari-Material/releases/download/release-v1.6.1/komari-theme-material-build-36e73e2.zip",
+      "sha256": "13a9a06d97f345522ed046b76028626576fa13c46b2b4d48bd4663e6d66165b5"
     },
     {
       "name": "Midnight Observatory",
@@ -618,15 +618,15 @@
         "zh-CN": "电子二次元监控面板主题，融合动漫 HUD 与稳定性面板。",
         "en": "An anime HUD and light sci-fi Komari dashboard with a built-in stability panel."
       },
-      "version": "2.1.1",
+      "version": "2.2.0",
       "author": {
         "zh-CN": "Miuler",
         "en": "Miuler"
       },
       "url": "https://github.com/saladinxp/komari-nano-muse",
       "preview": "https://raw.githubusercontent.com/saladinxp/komari-nano-muse/refs/heads/main/preview.png",
-      "download": "https://github.com/saladinxp/komari-nano-muse/releases/download/v2.1.1/nanomuse-2.1.1.zip",
-      "sha256": "71a4ab54d09ba261e3cbe6c8a049cded6b595c93231bd0bfad74e9f9fe302869"
+      "download": "https://github.com/saladinxp/komari-nano-muse/releases/download/v2.2.0/nanomuse-2.2.0.zip",
+      "sha256": "cec4b1da057fcd59148dfbb545d51823e39f4edd96fd5fd1c037be2207843ef1"
     },
     {
       "name": "Komari Next",
@@ -705,12 +705,12 @@
       "name": "Pane",
       "short": "pane",
       "description": "基于 Solid Glass 设计系统的厚重烟熏玻璃风格 Komari 监控主题 / A Solid Glass theme for Komari Monitor",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "author": "Prstra",
       "url": "https://github.com/PRSSTRA/komari-theme-pane",
       "preview": "https://raw.githubusercontent.com/PRSSTRA/komari-theme-pane/main/preview.png",
-      "download": "https://github.com/PRSSTRA/komari-theme-pane/releases/download/v1.0.4/komari-theme-pane-1.0.4.zip",
-      "sha256": "eb8966ee7a0663a4e50846b1c38f9b0f781d82c4865f2a9e1f116a2972f9cb42"
+      "download": "https://github.com/PRSSTRA/komari-theme-pane/releases/download/v1.0.5/komari-theme-pane-1.0.5.zip",
+      "sha256": "9ae7fb4ea55d37e8dbd72b6b04c0a6016c1bb2ef4d3bd3cfbee1ed84eb80ba10"
     },
     {
       "name": {
