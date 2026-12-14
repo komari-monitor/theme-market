@@ -850,6 +850,17 @@
       "sha256": "983d6faee8595cbf35d758cca899a9b6141fdc936fc90cbac3c2a051aed31132"
     },
     {
+      "name": "Timefall · 时间雨",
+      "short": "Timefall",
+      "description": "时间雨晴雨场景、点阵地图、地区聚合、服务器总览、30天可用率与内置音乐。参考 Meridian 移植 · by sanqixy",
+      "version": "0.3.2",
+      "author": "sanqixy",
+      "url": "https://github.com/sanqixy-sudo/komari-theme-timefall",
+      "preview": "https://raw.githubusercontent.com/sanqixy-sudo/komari-theme-timefall/main/preview.png",
+      "download": "https://github.com/sanqixy-sudo/komari-theme-timefall/releases/download/v0.3.2/Timefall-v0.3.2.zip",
+      "sha256": "88c973dad824d601afbf8fe0e61245ec5e33323c1f734d75a2a54642f2f68843"
+    },
+    {
       "name": "Transit",
       "short": "Transit",
       "description": "A topology-first network operations theme for Komari",
