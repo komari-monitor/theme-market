@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T21:40:22.749Z",
+  "updated_at": "2026-12-14T01:14:44.000Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -271,7 +271,7 @@
       "url": "https://github.com/VoyagerProbe/Glassmorphism-Plus",
       "preview": "https://raw.githubusercontent.com/VoyagerProbe/Glassmorphism-Plus/main/docs/preview.png",
       "download": "https://github.com/VoyagerProbe/Glassmorphism-Plus/releases/download/v3.1.0/Glassmorphism-Plus-release-3.1.0.zip",
-      "sha256": "3005e2ce86d9d455d9abf9965039c496adfc0ed9e97040046fbd553789a49465"
+      "sha256": "f3faffb346c408e070488bab9b20658d683e5f0f4a7d29cb1ab7f53697fda3f8"
     },
     {
       "name": "Komari Glassmorphism TS",
