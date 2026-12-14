@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T01:48:33.000Z",
+  "updated_at": "2026-12-14T01:48:44.000Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -316,6 +316,17 @@
       "preview": "https://raw.githubusercontent.com/baranwang/komari-theme-glyphscape/main/preview.png",
       "download": "https://github.com/baranwang/komari-theme-glyphscape/releases/download/v1.0.0/komari-theme-glyphscape.zip",
       "sha256": "f34a2f06defc168f4dd4d415aa7aa8a241521650ff50358d51f660272611419b"
+    },
+    {
+      "name": "Glyphscape 字景",
+      "short": "glyphscape-koi",
+      "description": "字符场景主题（Komari 移植版）：锦鲤 / 灵鲤 / 幽灵三套场景、点阵地球仪、三网延迟与双币折算。 / Glyphscape for Komari: three ASCII scenes, a dot-matrix globe, tri-carrier latency and dual-currency cost.",
+      "version": "1.1.7",
+      "author": "jynn77",
+      "url": "https://github.com/jynn77/komari-glyphscape",
+      "preview": "https://raw.githubusercontent.com/jynn77/komari-glyphscape/main/preview.png",
+      "download": "https://github.com/jynn77/komari-glyphscape/releases/download/v1.1.7/komari-glyphscape-koi-theme.zip",
+      "sha256": "6ec0c5735e1cc3e19ecd3e6152f2f3dc4ee59bd1c55768cd0e7505e05dcbb5c2"
     },
     {
       "name": "Horizon",
