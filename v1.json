@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T11:26:41.596Z",
+  "updated_at": "2026-12-14T01:14:44.000Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -853,12 +853,12 @@
       "name": "Timefall · 时间雨",
       "short": "Timefall",
       "description": "时间雨晴雨场景、点阵地图、地区聚合、服务器总览、30天可用率与内置音乐。参考 Meridian 移植 · by sanqixy",
-      "version": "0.2.2",
+      "version": "0.3.2",
       "author": "sanqixy",
       "url": "https://github.com/sanqixy-sudo/komari-theme-timefall",
       "preview": "https://raw.githubusercontent.com/sanqixy-sudo/komari-theme-timefall/main/preview.png",
-      "download": "https://github.com/sanqixy-sudo/komari-theme-timefall/releases/download/v0.2.2/Timefall-v0.2.2.zip",
-      "sha256": "22d4efaf75df0c36705fcee2cc15b610de011458561ca0b10a077f41b09c4cc3"
+      "download": "https://github.com/sanqixy-sudo/komari-theme-timefall/releases/download/v0.3.2/Timefall-v0.3.2.zip",
+      "sha256": "88c973dad824d601afbf8fe0e61245ec5e33323c1f734d75a2a54642f2f68843"
     },
     {
       "name": "Transit",
