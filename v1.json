@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T01:49:27.000Z",
+  "updated_at": "2026-12-15T06:50:48.536Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -788,6 +788,17 @@
       "preview": "https://raw.githubusercontent.com/zleywb/nezha-minimal/refs/heads/main/preview.png",
       "download": "https://github.com/zleywb/nezha-minimal/releases/download/V1.1.20/nezha-minimal.zip",
       "sha256": "1d8193d03f67e147abe2a4fc161dacb22499ed8db76e93ec7fdd54f2dabde8c2"
+    },
+    {
+      "name": "NodeStatus",
+      "short": "NodeStatus",
+      "description": "致敬经典行式探针的数据密度与工业控制台质感：分段进度条、等宽数字、行式节点列表与实时状态灯。",
+      "version": "1.0.1",
+      "author": "NodeStatus",
+      "url": "https://github.com/hausen1012/komari-nodestatus-theme",
+      "preview": "https://raw.githubusercontent.com/hausen1012/komari-nodestatus-theme/master/preview.png",
+      "download": "https://github.com/hausen1012/komari-nodestatus-theme/releases/download/v1.0.1/nodestatus-theme.zip",
+      "sha256": "17eb9da2be143fdf161186d1dbd4ac47239f7c1a8f6b84b4d9ff7cf358fe909f"
     },
     {
       "name": "Omarchy",
