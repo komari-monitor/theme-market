@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T01:49:27.000Z",
+  "updated_at": "2026-12-15T03:35:05.536Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -466,6 +466,17 @@
       "preview": "https://opengraph.githubassets.com/1/fanchengliu/komari-next-pro",
       "download": "https://github.com/fanchengliu/komari-next-pro/releases/download/v2.0.0/komari-next-pro-v2.0.0-komari-upload.zip",
       "sha256": "e557a5fe89eab5ec0b553f631511e499a01b611481e13771e8c5d3f8268b50ba"
+    },
+    {
+      "name": "Komari-NezhaBeautify",
+      "short": "Komari-NezhaBeautify",
+      "description": "Komari Nezha 风格主题 + 流量条 + 延迟/丢包条",
+      "version": "1.0.0",
+      "author": "Alilang",
+      "url": "https://github.com/gugetang/Komari-NezhaBeautify",
+      "preview": "https://github.com/user-attachments/assets/b9cd88b2-8ac2-4e20-bde3-c32855e26cb5",
+      "download": "https://github.com/gugetang/Komari-NezhaBeautify/releases/download/v1.0.0/Komari-NezhaBeautify.zip",
+      "sha256": "3b686276d5b54d84e33a9667045a7b8530ab3ad24969829c5265414dc87f3b58"
     },
     {
       "name": "Komari Carbon",
