@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T01:49:27.000Z",
+  "updated_at": "2026-12-16T01:38:41.132Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -936,6 +936,17 @@
       "preview": "https://raw.githubusercontent.com/tfhmc/serverstatus/main/preview.png",
       "download": "https://github.com/tfhmc/serverstatus/releases/download/v1.0.18/ServerStatus-v1.0.18.zip",
       "sha256": "50398035ab1179bb2df3c04857057072b0f955d65166811da1655d7d6e3441cc"
+    },
+    {
+      "name": "丝柯克 · 星渊",
+      "short": "Skirk",
+      "description": "Komari 液态玻璃主题。晨曦、白昼、晚霞、星夜随当地时间切换，支持节点分组滑动、实时资源与流量图表、互动看板娘。",
+      "version": "5.3.0",
+      "author": "IKUNHEIHIE",
+      "url": "https://github.com/IKUNHEIHIE/komari-theme-skirk",
+      "preview": "https://raw.githubusercontent.com/IKUNHEIHIE/komari-theme-skirk/main/preview.png",
+      "download": "https://github.com/IKUNHEIHIE/komari-theme-skirk/releases/download/v5.3.0/Skirk.zip",
+      "sha256": "3633d973f9e1e732f02ea16fb6de1a79c5b08aae1bcf72a7f4230bca44cf693f"
     },
     {
       "name": "Slate",
