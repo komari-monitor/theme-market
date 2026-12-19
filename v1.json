@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T01:49:27.000Z",
+  "updated_at": "2026-12-19T06:49:03.572Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -788,6 +788,17 @@
       "preview": "https://raw.githubusercontent.com/zleywb/nezha-minimal/refs/heads/main/preview.png",
       "download": "https://github.com/zleywb/nezha-minimal/releases/download/V1.1.20/nezha-minimal.zip",
       "sha256": "1d8193d03f67e147abe2a4fc161dacb22499ed8db76e93ec7fdd54f2dabde8c2"
+    },
+    {
+      "name": "Komari-Theme-Obsidian-Cosmos",
+      "short": "obsidian-cosmos",
+      "description": "A live atlas of server health, traffic, and latency.",
+      "version": "0.1.1",
+      "author": "Colex · Adapted for Komari",
+      "url": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos",
+      "preview": "https://raw.githubusercontent.com/Waneko71/Komari-Theme-Obsidian-Cosmos/main/preview.png",
+      "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.1/Komari-Theme-Obsidian-Cosmos-0.1.1.zip",
+      "sha256": "c377b5e1e0813fb90f90f7dc6302896f23dcab6d65c9e6cb42cda0381826f63d"
     },
     {
       "name": "Omarchy",
