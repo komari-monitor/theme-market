@@ -25,7 +25,7 @@ jobs:
       contains(github.event.issue.body, '### 主题包下载地址 / Theme package URL')
     runs-on: ubuntu-latest
     concurrency:
-      group: theme-market-catalog-writes
+      group: theme-submission-${{ github.event.issue.number || inputs.issue_number }}
       cancel-in-progress: false
     env:
       ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}

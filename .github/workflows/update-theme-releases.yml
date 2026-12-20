@@ -13,10 +13,12 @@ jobs:
   update:
     runs-on: ubuntu-latest
     concurrency:
-      group: theme-market-catalog-writes
+      group: theme-release-updates
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
