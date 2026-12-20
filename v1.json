@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T01:49:27.000Z",
+  "updated_at": "2026-12-19T10:18:15.732Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -799,6 +799,17 @@
       "preview": "https://raw.githubusercontent.com/with5/komari-theme-omarchy/main/preview.png",
       "download": "https://github.com/with5/komari-theme-omarchy/releases/download/v1.0.4/omarchy.zip",
       "sha256": "12b4eed3ada4da4d8aa7cd4d8dd97c1bef589492cb24f5cc6e184bac246a6ead"
+    },
+    {
+      "name": "Komari Orbit",
+      "short": "Orbit",
+      "description": "交互式 ASCII 地球与环形文字，按地区查看节点、网络与流量。",
+      "version": "1.4.4",
+      "author": "handsomezhuzhu",
+      "url": "https://github.com/handsomezhuzhu/komari-theme-orbit",
+      "preview": "https://raw.githubusercontent.com/handsomezhuzhu/komari-theme-orbit/main/preview.png",
+      "download": "https://github.com/handsomezhuzhu/komari-theme-orbit/releases/download/v1.4.4/komari-theme-orbit-1.4.4.zip",
+      "sha256": "b27add6f1c95f067388a1495d9ed4ff8509071adaf24a98009effd2ac89aa36a"
     },
     {
       "name": "Pane",
