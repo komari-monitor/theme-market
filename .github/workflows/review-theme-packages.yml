@@ -141,7 +141,7 @@ jobs:
             const result = summary(JSON.parse(process.env.TARGETS), "reports", runUrl, head);
             await core.summary.addRaw(result.body).write();
             if (process.env.PUBLISH === "true") {
-              const posted = await publish(github, context, Number(process.env.PR_NUMBER), head, result.body);
+              const posted = await publish(github, context, Number(process.env.PR_NUMBER), head, result.body, result.review);
               if (!posted) core.info("PR closed or updated. Skipped stale review.");
             }
             if (result.incomplete) core.setFailed("One or more theme reviews were missing or invalid");

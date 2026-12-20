@@ -3,15 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { isDeepStrictEqual } = require("node:util");
 
-const marker = "<!-- theme-ai-package-review -->";
-
-function checkPull(pull, repository) {
-  if (pull.state !== "open" || pull.head.repo?.full_name !== repository.full_name ||
-      pull.base.ref !== repository.default_branch || pull.user.login !== "github-actions[bot]" ||
-      !/^bot\/(theme-submission-\d+|update-theme-releases)$/.test(pull.head.ref)) {
-    throw new Error("Expected an open theme catalog PR from this repository's automation");
-  }
-}
+const { checkPull, publish, reviewMarker } = require("./review-comments.cjs");
 
 function changedThemes(base, head) {
   const previous = new Map(base.themes.map(item => [item.short.toLowerCase(), item]));
@@ -73,7 +65,7 @@ function summary(targets, directory, runUrl, revision) {
       return { ...target, verdict: "⚪ 审核未完成", focus: "请查看工作流日志", details: "未获得有效报告，请检查工作流后重试。" };
     }
   });
-  const parts = [marker, "## AI 锐评与主题审核 / AI theme review"];
+  const parts = [reviewMarker, "## AI 锐评与主题审核 / AI theme review"];
   if (entries.length > 1) {
     parts.push(["| 主题 | 版本 | 审核结论 | 主要关注点 |", "| --- | --- | --- | --- |",
       ...entries.map(t => "| " + [t.short, cell(t.version), t.verdict, cell(t.focus)].join(" | ") + " |"),
@@ -85,25 +77,9 @@ function summary(targets, directory, runUrl, revision) {
     parts.push(item.details.length <= limit ? item.details :
       item.details.slice(0, limit) + "\n\n（报告过长，完整内容见本次工作流的审核文件。）");
   }
+  const review = !incomplete && entries.length === 1 ? parts.slice(2).join("\n\n") : "";
   parts.push("AI 静态审核仅供人工决策参考。提交 `" + revision.slice(0, 7) + "` · [运行记录](" + runUrl + ")");
-  return { body: parts.join("\n\n"), incomplete };
-}
-
-async function publish(github, context, number, head, body) {
-  const repo = context.repo;
-  const { data: pull } = await github.rest.pulls.get({ ...repo, pull_number: number });
-  if (pull.state !== "open" || pull.head.sha !== head) return false;
-  checkPull(pull, context.payload.repository);
-  const issues = github.rest.issues;
-  const params = { ...repo, issue_number: number };
-  const comments = await github.paginate(issues.listComments, { ...params, per_page: 100 });
-  const existing = comments.find(c => c.user?.login === "github-actions[bot]" && c.body?.startsWith(marker));
-  if (existing) {
-    await issues.updateComment({ ...repo, comment_id: existing.id, body });
-  } else {
-    await issues.createComment({ ...params, body });
-  }
-  return true;
+  return { body: parts.join("\n\n"), incomplete, review };
 }
 
 module.exports = { checkPull, changedThemes, plan, report, summary, publish };
