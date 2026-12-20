@@ -5,6 +5,14 @@ on:
     paths:
       - v1.json
       - scripts/check-catalog-order.mjs
+      - scripts/prepare_theme_review.py
+      - scripts/theme-review.cjs
+      - tests/test_theme_review.py
+      - tests/theme-review.test.cjs
+      - .github/workflows/review-theme-packages.yml
+      - .github/workflows/update-theme-releases.yml
+      - .github/prompts/theme-package-codex-review.md
+      - .github/schemas/theme-package-review.schema.json
       - scripts/theme_submission.py
       - tests/test_theme_submission.py
       - .github/ISSUE_TEMPLATE/**
@@ -15,6 +23,14 @@ on:
     paths:
       - v1.json
       - scripts/check-catalog-order.mjs
+      - scripts/prepare_theme_review.py
+      - scripts/theme-review.cjs
+      - tests/test_theme_review.py
+      - tests/theme-review.test.cjs
+      - .github/workflows/review-theme-packages.yml
+      - .github/workflows/update-theme-releases.yml
+      - .github/prompts/theme-package-codex-review.md
+      - .github/schemas/theme-package-review.schema.json
       - scripts/theme_submission.py
       - tests/test_theme_submission.py
       - .github/ISSUE_TEMPLATE/**
@@ -35,3 +51,4 @@ jobs:
           python-version: "3.12"
       - run: node scripts/check-catalog-order.mjs
       - run: python -m unittest discover -s tests -v
+      - run: node --test tests/theme-review.test.cjs

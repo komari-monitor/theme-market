@@ -1,0 +1,147 @@
+name: Review Theme Packages
+run-name: "Review theme PR #${{ inputs.pull_request_number }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      pull_request_number:
+        description: Bot-generated theme catalog PR number
+        required: true
+        type: string
+      publish:
+        description: Update the review comment on the PR
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: theme-review-${{ inputs.pull_request_number }}-${{ inputs.publish }}
+  cancel-in-progress: true
+
+jobs:
+  plan:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      head: ${{ steps.plan.outputs.head }}
+      targets: ${{ steps.plan.outputs.targets }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: plan
+        uses: actions/github-script@v7
+        env:
+          PR_NUMBER: ${{ inputs.pull_request_number }}
+        with:
+          script: |
+            const { plan } = require('./scripts/theme-review.cjs');
+            const { data: pull } = await github.rest.pulls.get({
+              ...context.repo, pull_number: Number(process.env.PR_NUMBER),
+            });
+            const targets = plan(pull, context.payload.repository);
+            core.setOutput("head", pull.head.sha);
+            core.setOutput("targets", JSON.stringify(targets));
+
+  review:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        theme: ${{ fromJSON(needs.plan.outputs.targets) }}
+    steps:
+      # Run trusted workflow code only. The PR revision is read as catalog data via git show.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prepare verified theme and public materials
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ needs.plan.outputs.head }}
+          THEME: ${{ matrix.theme.short }}
+        run: python -m scripts.prepare_theme_review --head="$HEAD_SHA" --short="$THEME"
+      - name: Resolve Responses API endpoint
+        id: endpoint
+        env:
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          from urllib.parse import urlparse
+          base = os.environ["OPENAI_BASE_URL"].strip().rstrip("/")
+          if not os.environ["OPENAI_API_KEY"] or urlparse(base).scheme != "https" or "\n" in base or "\r" in base:
+              raise SystemExit("Missing OpenAI configuration or invalid HTTPS endpoint")
+          if not base.endswith("/responses"):
+              base += "/responses" if base.endswith("/v1") else "/v1/responses"
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print("endpoint=" + base, file=output)
+          PY
+      - name: Review theme with Codex
+        uses: openai/codex-action@72a8252ca7bc8723ad872daa57b92783c378dc11 # v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          responses-api-endpoint: ${{ steps.endpoint.outputs.endpoint }}
+          permission-profile: ":read-only"
+          prompt-file: .github/prompts/theme-package-codex-review.md
+          output-schema-file: .github/schemas/theme-package-review.schema.json
+          output-file: ${{ runner.temp }}/report.json
+          codex-args: '["--config", "web_search=disabled"]'
+          model: ${{ vars.OPENAI_MODEL }}
+          allow-bots: true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: theme-review-${{ matrix.theme.short }}
+          path: ${{ runner.temp }}/report.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: true
+
+  summarize:
+    needs: [plan, review]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: theme-review-*
+          path: reports
+      - name: Summarize and update review
+        uses: actions/github-script@v7
+        env:
+          HEAD_SHA: ${{ needs.plan.outputs.head }}
+          TARGETS: ${{ needs.plan.outputs.targets }}
+          PR_NUMBER: ${{ inputs.pull_request_number }}
+          PUBLISH: ${{ inputs.publish }}
+        with:
+          script: |
+            const { summary, publish } = require('./scripts/theme-review.cjs');
+            const runUrl = process.env.GITHUB_SERVER_URL + "/" + process.env.GITHUB_REPOSITORY + "/actions/runs/" + context.runId;
+            const head = process.env.HEAD_SHA;
+            const result = summary(JSON.parse(process.env.TARGETS), "reports", runUrl, head);
+            await core.summary.addRaw(result.body).write();
+            if (process.env.PUBLISH === "true") {
+              const posted = await publish(github, context, Number(process.env.PR_NUMBER), head, result.body);
+              if (!posted) core.info("PR closed or updated. Skipped stale review.");
+            }
+            if (result.incomplete) core.setFailed("One or more theme reviews were missing or invalid");

@@ -69,3 +69,18 @@ Provide the project URL, package download URL, preview image URL, theme name, un
 现有 Release 更新工作流每六小时运行一次。它只处理目录中由 GitHub 仓库支持、已有安装包和 SHA-256 的主题，使用仓库地址、最新 Release 标签和当前资源名构造下载地址，并以 GitHub API 资源地址作为后备。下载包通过根 manifest、`short`、版本和 SHA-256 校验后，Action 才会创建 PR。
 
 The existing Release update workflow runs every six hours. It only processes catalog themes backed by GitHub repositories with an installable package and SHA-256. It constructs a download URL from the repository URL, latest Release tag and current asset name, with the GitHub API asset URL as a fallback. A PR is created only after the package passes root-manifest, `short`, version and SHA-256 checks.
+
+## AI 主题审核 / AI Theme Review
+
+上架或版本更新流程新建、更新机器人 PR 后，`Review Theme Packages` 会分别审核变更的主题，汇总到同一条 PR 评论。审核关注功能、外部服务、数据去向与公开说明是否一致。主题可以提供管理功能或使用第三方服务。请在文档或设置中说明重要的远程行为、默认开关、接收方及涉及的数据，并区分站长和访客。
+
+审核使用校验过的 ZIP、市场描述和可用的预览图。GitHub 项目优先读取发布标签对应的 README 和发布说明。若只能获取默认分支 README，会标明来源。审核仅供人工决策参考，不会自动合并、拒绝或关闭 PR。缺少有效报告的主题标为“审核未完成”。
+
+维护者可在 Actions 中手动运行 `Review Theme Packages`，使用默认分支并填写机器人 PR 编号。取消勾选 `publish` 可仅查看 Actions 汇总。模型使用组织或仓库的 `OPENAI_API_KEY`、`OPENAI_BASE_URL` 密钥和 `OPENAI_MODEL` 变量。
+
+The workflow reviews each changed package independently and updates one comment on the bot PR. It compares the verified ZIP with the catalog description, available preview, release notes and README. Document who receives data, what is sent and which remote features are enabled by default. Reviews are advisory and never merge or close PRs. Maintainers can rerun the workflow on the default branch with the PR number and clear `publish` to preview the report in Actions only.
+
+```sh
+python3 -m unittest discover -s tests
+node --test tests/theme-review.test.cjs
+```
