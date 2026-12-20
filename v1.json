@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T07:57:36.137Z",
+  "updated_at": "2026-12-20T07:59:22.429Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -111,6 +111,17 @@
       "preview": "https://raw.githubusercontent.com/ruruamour/komari-theme-bento/main/preview.png",
       "download": "https://github.com/ruruamour/komari-theme-bento/releases/download/v1.0.0/komari-bento.zip",
       "sha256": "4f14953742fa7c6e9764c25e96848c85d97f4e52b1ad46bf951fce48a0691c3b"
+    },
+    {
+      "name": "Komari BlackIce",
+      "short": "BlackIce",
+      "description": "A Black Ice inspired theme for Komari",
+      "version": "1.0.1",
+      "author": "MousseC",
+      "url": "https://github.com/MousseC/komari-theme-black-ice",
+      "preview": "https://raw.githubusercontent.com/MousseC/komari-theme-black-ice/master/docs/preview.png",
+      "download": "https://github.com/MousseC/komari-theme-black-ice/releases/download/v1.0.1/komari-theme-blackice-build-8341e1f.zip",
+      "sha256": "fc0901525a42f92d00182725379a45097e8d0aa4631aaabd76c0b8aa8ec9c54c"
     },
     {
       "name": "komari-theme-blackwhite",
