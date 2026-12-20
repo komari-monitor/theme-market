@@ -143,6 +143,19 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(manifest["short"], "TestTheme")
         self.assertEqual(manifest["version"], "1.2.3")
 
+    def test_translated_theme_metadata(self):
+        data = {
+            "short": "Localized", "version": "1.0",
+            "name": {"zh-CN": "毛玻璃", "en": "Glass"},
+            "author": {"en": "Team"}, "description": {"zh-CN": "主题", "en": "Theme"},
+        }
+        self.assertEqual(submission.inspect_theme_package(make_theme_zip(data)), data)
+        self.assertEqual(submission.inline_code(data["name"]), "`毛玻璃`")
+        for key, bad in (("name", {}), ("author", {"en": 7}), ("description", {"": "X"}),
+                         ("short", {"en": "Test"}), ("version", {"en": "1.0"})):
+            with self.subTest(field=key), self.assertRaises(submission.SubmissionError):
+                submission.inspect_theme_package(make_theme_zip({**data, key: bad}))
+
     def test_manifest_must_be_at_archive_root(self):
         output = BytesIO()
         with zipfile.ZipFile(output, "w") as archive:

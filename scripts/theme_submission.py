@@ -352,7 +352,18 @@ def required_manifest_text(manifest: dict[str, Any], field: str) -> str:
     return value.strip()
 
 
-def inspect_theme_package(package_data: bytes) -> dict[str, str]:
+def localized_manifest_text(manifest: dict[str, Any], field: str) -> str | dict[str, str]:
+    value = manifest.get(field)
+    if field == "description" and (value is None or isinstance(value, str)):
+        return (value or "").strip()
+    if isinstance(value, dict) and value and all(
+        locale.strip() and isinstance(text, str) and text.strip() for locale, text in value.items()
+    ):
+        return {locale: text.strip() for locale, text in value.items()}
+    return required_manifest_text(manifest, field)
+
+
+def inspect_theme_package(package_data: bytes) -> dict[str, Any]:
     try:
         archive = zipfile.ZipFile(BytesIO(package_data))
     except (OSError, zipfile.BadZipFile) as error:
@@ -415,21 +426,15 @@ def inspect_theme_package(package_data: bytes) -> dict[str, str]:
 
     if not isinstance(manifest, dict):
         raise SubmissionError("komari-theme.json 必须是 JSON 对象 / komari-theme.json must be a JSON object")
-    name = required_manifest_text(manifest, "name")
+    name = localized_manifest_text(manifest, "name")
     short = validate_short(required_manifest_text(manifest, "short"))
     version = required_manifest_text(manifest, "version")
-    author = required_manifest_text(manifest, "author")
-    description = manifest.get("description", "")
-    if description is None:
-        description = ""
-    if not isinstance(description, str):
-        raise SubmissionError(
-            "komari-theme.json 的 description 必须是字符串 / komari-theme.json description must be a string"
-        )
+    author = localized_manifest_text(manifest, "author")
+    description = localized_manifest_text(manifest, "description")
     return {
         "name": name,
         "short": short,
-        "description": description.strip(),
+        "description": description,
         "version": version,
         "author": author,
     }
@@ -479,7 +484,7 @@ def process_github_submission(
             "最新 GitHub Release 没有 ZIP 资源 / Latest GitHub Release has no ZIP asset"
         )
 
-    valid_packages: list[tuple[dict[str, Any], bytes, dict[str, str]]] = []
+    valid_packages: list[tuple[dict[str, Any], bytes, dict[str, Any]]] = []
     failures: list[str] = []
     for asset in zip_assets:
         try:
@@ -589,6 +594,8 @@ def add_theme_to_catalog(catalog: dict[str, Any], theme: dict[str, Any]) -> None
 
 
 def inline_code(value: Any) -> str:
+    if isinstance(value, dict):
+        value = value.get("zh-CN") or value.get("en") or next(iter(value.values()), "")
     text = str(value).replace("`", "'").replace("|", "\\|")
     text = " ".join(text.splitlines())
     return f"`{text}`"
