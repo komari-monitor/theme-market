@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T08:07:26.000Z",
+  "updated_at": "2026-12-21T05:42:57.502Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -50,12 +50,12 @@
       "name": "镜界 · Aperture",
       "short": "aperture",
       "description": "镜界 · Aperture — 液态玻璃与深浅双空间风格的 Komari 节点监控主题 / Aperture — Liquid Glass & Spatial Dual-Theme for Komari Monitor",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "author": "Jett Hayes",
       "url": "https://github.com/JettHayes/komari-aperture",
       "preview": "https://raw.githubusercontent.com/JettHayes/komari-aperture/main/docs/images/komari-spatial-glass-showcase.png",
-      "download": "https://github.com/JettHayes/komari-aperture/releases/download/v2.0.0/komari-aperture-theme.zip",
-      "sha256": "31f5527398e92c345e95449ef5e8b0b4f8a47181ec2414e1a48775e6200f3231"
+      "download": "https://github.com/JettHayes/komari-aperture/releases/download/v2.1.0/komari-aperture-theme.zip",
+      "sha256": "c9635ed835f0b8c8ee2e1f36edccaff9b72076fe2de3a29116aad00714e2d797"
     },
     {
       "name": "Komari Theme ASCII",
@@ -72,12 +72,12 @@
       "name": "komari-asciiterm",
       "short": "asciiterm",
       "description": "全字符终端风格 Komari 主题：等宽框线面板、字符量表、三网延迟字符网格、可旋转节点地球与灵鲤水面，并支持内容与字符共融的全字符模式。 / Terminal-style Komari theme built from monospace characters, with a rotatable node globe and a living koi pond.",
-      "version": "1.7.1",
+      "version": "1.10.4",
       "author": "jynn77",
       "url": "https://github.com/jynn77/komari-asciiterm",
       "preview": "https://raw.githubusercontent.com/jynn77/komari-asciiterm/main/preview.png",
-      "download": "https://github.com/jynn77/komari-asciiterm/releases/download/v1.7.1/komari-asciiterm-theme.zip",
-      "sha256": "6e9930b76c0660c682d8bdcfec98b467ff569c72dfca71c0989a14dd4e2cf2f7"
+      "download": "https://github.com/jynn77/komari-asciiterm/releases/download/v1.10.4/komari-asciiterm-theme.zip",
+      "sha256": "2225529dde19268cb6c33ae7b835f9141eb613e9790e6a25bd9a84abe8ab0bac"
     },
     {
       "name": "Atlas",
@@ -160,23 +160,23 @@
       "name": "komari-btop",
       "short": "btop-char",
       "description": "btop++ 风格的全字符监控看板：十字框线面板、盲文点阵波形、分段量表与热键状态栏，含 fleet / monitor / details 三个视图。 / A btop++-style dashboard built entirely from monospace characters, with fleet, monitor and details views.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "jynn77",
       "url": "https://github.com/jynn77/komari-btop",
       "preview": "https://raw.githubusercontent.com/jynn77/komari-btop/main/preview.png",
-      "download": "https://github.com/jynn77/komari-btop/releases/download/v1.1.1/komari-btop-char-theme.zip",
-      "sha256": "a7bf39771ea9ec4d2c909c3ac36e18e528ffd17fdea1030cecec558f6f4c1b1b"
+      "download": "https://github.com/jynn77/komari-btop/releases/download/v1.1.2/komari-btop-char-theme.zip",
+      "sha256": "8304f7ab1614de196e82f076fdc584d54cbf0da1e5f58763352aa8a726c4cc90"
     },
     {
       "name": "Btop Minimal",
       "short": "btop-minimal",
       "description": "A minimal btop-inspired Komari monitor theme.",
-      "version": "1.7.4",
+      "version": "1.7.5",
       "author": "Tao",
       "url": "https://github.com/yt1988/komari-btop-minimal",
       "preview": "https://raw.githubusercontent.com/yt1988/komari-btop-minimal/master/preview.png",
-      "download": "https://github.com/yt1988/komari-btop-minimal/releases/download/v1.7.4/komari-btop-minimal.zip",
-      "sha256": "f1ade873fb20c2245f2c202317409dcefd509853e817a8cab8b4c48f128ffed0"
+      "download": "https://github.com/yt1988/komari-btop-minimal/releases/download/v1.7.5/komari-btop-minimal.zip",
+      "sha256": "40d0fda011047deb9d073bce07a1c3eb05d1137bd0c0aa7933857ba4bb4bb6eb"
     },
     {
       "name": "btop++ 极客终端",
@@ -266,12 +266,12 @@
       "name": "Komari Emerald Insights · 翡翠洞察",
       "short": "emerald-insights",
       "description": "现代翡翠风格全功能监控主题：集成资源概览大盘、30天在线率、IP质量与流媒体/AI解锁一览（支持查看详细评分与能力）、流量重置趋势以及节点成本与续费分析。 / Modern emerald theme featuring Resource Insights, 30-day availability, IP quality & streaming unlock overview, traffic reset trends, and VPS cost/renewal analytics.",
-      "version": "2.2.2",
+      "version": "2.2.3",
       "author": "Chen017",
       "url": "https://github.com/Chen017/komari-theme-emerald-insights",
       "preview": "https://raw.githubusercontent.com/Chen017/komari-theme-emerald-insights/master/preview.png",
-      "download": "https://github.com/Chen017/komari-theme-emerald-insights/releases/download/v2.2.2/komari-theme-emerald-insights.zip",
-      "sha256": "518c84486ba7fc922d82e65906623e0c9731c6f03b466da811e89d713e10d596"
+      "download": "https://github.com/Chen017/komari-theme-emerald-insights/releases/download/v2.2.3/komari-theme-emerald-insights.zip",
+      "sha256": "bb8bd2618c9494e964ae5a956fabd3e15b366d2b3dff51910d084b9616de2ed7"
     },
     {
       "name": "Glassmorphism Enhanced",
@@ -299,23 +299,23 @@
       "name": "Komari Glassmorphism",
       "short": "Glassmorphism",
       "description": "A Glassmorphism theme for Komari",
-      "version": "3.4.5",
+      "version": "3.5.0",
       "author": "sanrokamlan",
       "url": "https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism",
       "preview": "https://raw.githubusercontent.com/sanrokamlan-prog/komari-theme-Glassmorphism/refs/heads/main/docs/preview.png",
-      "download": "https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism/releases/download/v3.4.5/komari-theme-Glassmorphism-build-b816ce8.zip",
-      "sha256": "999d61356a05f18010a433cb9e4bc3ee5a09845c727b73d5fff241b26037c34e"
+      "download": "https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism/releases/download/v3.5.0/komari-theme-Glassmorphism-build-2d5ca08.zip",
+      "sha256": "5ab8ddf9baf620545f39e3670882e8aaf7db5a4c88a324b1a45cfbcd36b59e1d"
     },
     {
       "name": "Komari Glassmorphism Plus",
       "short": "glassmorphism-plus",
       "description": "A customized Glassmorphism theme for Komari, based on the original theme by sanrokamlan.",
-      "version": "3.1.0",
+      "version": "3.1.2",
       "author": "VoyagerProbe",
       "url": "https://github.com/VoyagerProbe/Glassmorphism-Plus",
       "preview": "https://raw.githubusercontent.com/VoyagerProbe/Glassmorphism-Plus/main/docs/preview.png",
-      "download": "https://github.com/VoyagerProbe/Glassmorphism-Plus/releases/download/v3.1.0/Glassmorphism-Plus-release-3.1.0.zip",
-      "sha256": "f3faffb346c408e070488bab9b20658d683e5f0f4a7d29cb1ab7f53697fda3f8"
+      "download": "https://github.com/VoyagerProbe/Glassmorphism-Plus/releases/download/v3.1.2/Glassmorphism-Plus-release-3.1.2.zip",
+      "sha256": "d04682d74ab05b5278063ceb6a7c6bc305eea9f8a83e1964cc26f3c74ddd4ef1"
     },
     {
       "name": "Komari Glassmorphism TS",
@@ -376,12 +376,12 @@
       "name": "Horizon Neo",
       "short": "horizon-neo",
       "description": "高密度控制台风格的 Komari 主题：集群总览、节点卡片、流量周期与校准、延迟探针与丢包率、历史图表，中英双语，自定义字体与背景。A dense console-style Komari theme with cluster overview, node cards, traffic cycles, latency probes and packet loss, history charts, zh/en UI.",
-      "version": "1.10.4",
+      "version": "1.10.6",
       "author": "imrelax (based on Dowsion’s Horizon)",
       "url": "https://github.com/imrelax/Komari-Theme-Horizon-Neo",
       "preview": "https://raw.githubusercontent.com/imrelax/Komari-Theme-Horizon-Neo/aca827503045790bc49331298184df86012918b0/preview.png",
-      "download": "https://github.com/imrelax/Komari-Theme-Horizon-Neo/releases/download/v1.10.4/Komari-Theme-Horizon-Neo-v1.10.4.zip",
-      "sha256": "831ff893da4d564e4fbd4d61f8a79547897e4594daea4ae426f055cf305b0604"
+      "download": "https://github.com/imrelax/Komari-Theme-Horizon-Neo/releases/download/v1.10.6/Komari-Theme-Horizon-Neo-v1.10.6.zip",
+      "sha256": "80dbcc7fbc08bcde737d1bc732b939dc29d4a2e3aecea46bfe467aaae048ea98"
     },
     {
       "name": "ServerStatus-Hotaru",
@@ -826,12 +826,12 @@
       "name": "Komari-Theme-Obsidian-Cosmos",
       "short": "obsidian-cosmos",
       "description": "A live atlas of server health, traffic, and latency.",
-      "version": "0.1.2",
+      "version": "0.1.7",
       "author": "Colex · Adapted for Komari",
       "url": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos",
       "preview": "https://raw.githubusercontent.com/Waneko71/Komari-Theme-Obsidian-Cosmos/main/preview.png",
-      "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.2/Komari-Theme-Obsidian-Cosmos-0.1.2.zip",
-      "sha256": "c63a53be9b9e91ebe6826c282f80f2dfe4a3b310a4b9e885a33b84fd8752d507"
+      "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.7/Komari-Theme-Obsidian-Cosmos-0.1.7.zip",
+      "sha256": "62a0966c9e3c7408ad9e549d98648be3874d650822767c8378628cecf4fd9bcf"
     },
     {
       "name": "Omarchy",
@@ -963,12 +963,12 @@
       "name": "Komari-Theme-SAO",
       "short": "SAO",
       "description": "Komari Theme SAO Edition",
-      "version": "2.5.1",
+      "version": "2.6.1",
       "author": "WAOR",
       "url": "https://github.com/WAOR/Komari-Theme-SAO",
       "preview": "https://raw.githubusercontent.com/WAOR/Komari-Theme-SAO/main/preview.png",
-      "download": "https://github.com/WAOR/Komari-Theme-SAO/releases/download/v2.5.1/Komari-Theme-SAO-v2.5.1.zip",
-      "sha256": "72c140d80ff51e57bc7e8ede6d6a7ad339d8b7441fb74fa42fba7c1bb033fe66"
+      "download": "https://github.com/WAOR/Komari-Theme-SAO/releases/download/v2.6.1/Komari-Theme-SAO-v2.6.1.zip",
+      "sha256": "1ea0ea1902b456681373037c0084dad7511bdb3756be4208f58463b892bbbbfb"
     },
     {
       "name": "ServerSentry Komari",
