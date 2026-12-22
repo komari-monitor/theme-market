@@ -827,7 +827,7 @@
       "short": "obsidian-cosmos",
       "description": "A live atlas of server health, traffic, and latency.",
       "version": "0.1.11",
-      "author": "Colex · Adapted for Komari",
+      "author": "Ported from Colex",
       "url": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos",
       "preview": "https://raw.githubusercontent.com/Waneko71/Komari-Theme-Obsidian-Cosmos/main/preview.png",
       "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.11/Komari-Theme-Obsidian-Cosmos-0.1.11.zip",
