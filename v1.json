@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T05:42:57.502Z",
+  "updated_at": "2026-12-22T00:38:02.365Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -72,12 +72,12 @@
       "name": "komari-asciiterm",
       "short": "asciiterm",
       "description": "全字符终端风格 Komari 主题：等宽框线面板、字符量表、三网延迟字符网格、可旋转节点地球与灵鲤水面，并支持内容与字符共融的全字符模式。 / Terminal-style Komari theme built from monospace characters, with a rotatable node globe and a living koi pond.",
-      "version": "1.10.4",
+      "version": "1.10.5",
       "author": "jynn77",
       "url": "https://github.com/jynn77/komari-asciiterm",
       "preview": "https://raw.githubusercontent.com/jynn77/komari-asciiterm/main/preview.png",
-      "download": "https://github.com/jynn77/komari-asciiterm/releases/download/v1.10.4/komari-asciiterm-theme.zip",
-      "sha256": "2225529dde19268cb6c33ae7b835f9141eb613e9790e6a25bd9a84abe8ab0bac"
+      "download": "https://github.com/jynn77/komari-asciiterm/releases/download/v1.10.5/komari-asciiterm-theme.zip",
+      "sha256": "005af902e10a7933b91bc663a91f39538286e33aff1bca2eaf0a092ec444bc80"
     },
     {
       "name": "Atlas",
@@ -826,12 +826,12 @@
       "name": "Komari-Theme-Obsidian-Cosmos",
       "short": "obsidian-cosmos",
       "description": "A live atlas of server health, traffic, and latency.",
-      "version": "0.1.7",
+      "version": "0.1.11",
       "author": "Colex · Adapted for Komari",
       "url": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos",
       "preview": "https://raw.githubusercontent.com/Waneko71/Komari-Theme-Obsidian-Cosmos/main/preview.png",
-      "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.7/Komari-Theme-Obsidian-Cosmos-0.1.7.zip",
-      "sha256": "62a0966c9e3c7408ad9e549d98648be3874d650822767c8378628cecf4fd9bcf"
+      "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.11/Komari-Theme-Obsidian-Cosmos-0.1.11.zip",
+      "sha256": "aa92de83ca3754567c11262750c049aa7ecfa3a5a66a3fd8fede0a21c785d1b1"
     },
     {
       "name": "Omarchy",
