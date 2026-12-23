@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T00:38:02.365Z",
+  "updated_at": "2026-12-23T06:02:55.803Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -526,12 +526,12 @@
       "name": "Komari Observatory",
       "short": "LeoNetLab",
       "description": "A soft, responsive observatory theme for Komari with live telemetry, globe and Ping analytics.",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "author": "LeoNetLab",
       "url": "https://github.com/LeonR-92/komari-theme-leonetlab",
       "preview": "https://raw.githubusercontent.com/LeonR-92/komari-theme-leonetlab/main/docs/preview.png",
-      "download": "https://github.com/LeonR-92/komari-theme-leonetlab/releases/download/v1.7.0/komari-theme-leonetlab-build-v1.7.0.zip",
-      "sha256": "2ae8a397f37803496c39a60ec4244ebe72caac59793a9d44d75fed83c33d8d1e"
+      "download": "https://github.com/LeonR-92/komari-theme-leonetlab/releases/download/v1.7.1/komari-theme-leonetlab-build-v1.7.1.zip",
+      "sha256": "54db4eea42c6eef536d25bc0ebe5c435c799e4845d754fe71cb21e1bbd2d1794"
     },
     {
       "name": "Liberty City · 自由城",
@@ -826,12 +826,12 @@
       "name": "Komari-Theme-Obsidian-Cosmos",
       "short": "obsidian-cosmos",
       "description": "A live atlas of server health, traffic, and latency.",
-      "version": "0.1.11",
+      "version": "0.1.12",
       "author": "Ported from Colex",
       "url": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos",
       "preview": "https://raw.githubusercontent.com/Waneko71/Komari-Theme-Obsidian-Cosmos/main/preview.png",
-      "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.11/Komari-Theme-Obsidian-Cosmos-0.1.11.zip",
-      "sha256": "aa92de83ca3754567c11262750c049aa7ecfa3a5a66a3fd8fede0a21c785d1b1"
+      "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.12/Komari-Theme-Obsidian-Cosmos-0.1.12.zip",
+      "sha256": "4d4d29f618bb066a91778bef26a44e662b6e668cecb218e8492c4f7d021c3239"
     },
     {
       "name": "Omarchy",
