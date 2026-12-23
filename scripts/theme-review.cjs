@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { isDeepStrictEqual } = require("node:util");
 
-const { checkPull, publish, reviewMarker } = require("./review-comments.cjs");
+const { checkPull, publish, reviewMarker, mergeReleaseUpdate } = require("./review-comments.cjs");
 
 function changedThemes(base, head) {
   const previous = new Map(base.themes.map(item => [item.short.toLowerCase(), item]));
@@ -77,9 +77,11 @@ function summary(targets, directory, runUrl, revision) {
     parts.push(item.details.length <= limit ? item.details :
       item.details.slice(0, limit) + "\n\n（报告过长，完整内容见本次工作流的审核文件。）");
   }
+  const allAcceptable = !incomplete && entries.length > 0 &&
+    entries.every(item => /^🟢\s*可接受$/u.test(item.verdict));
   const review = !incomplete && entries.length === 1 ? parts.slice(2).join("\n\n") : "";
   parts.push("AI 静态审核仅供人工决策参考。提交 `" + revision.slice(0, 7) + "` · [运行记录](" + runUrl + ")");
-  return { body: parts.join("\n\n"), incomplete, review };
+  return { body: parts.join("\n\n"), incomplete, review, allAcceptable };
 }
 
-module.exports = { checkPull, changedThemes, plan, report, summary, publish };
+module.exports = { checkPull, changedThemes, plan, report, summary, publish, mergeReleaseUpdate };

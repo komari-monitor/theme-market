@@ -74,11 +74,11 @@ The existing Release update workflow runs every six hours. It only processes cat
 
 上架或版本更新流程新建、更新机器人 PR 后，`Review Theme Packages` 会分别审核变更的主题，汇总到同一条 PR 评论。审核关注功能、外部服务、数据去向与公开说明是否一致。主题可以提供管理功能或使用第三方服务。请在文档或设置中说明重要的远程行为、默认开关、接收方及涉及的数据，并区分站长和访客。
 
-审核使用校验过的 ZIP、市场描述和可用的预览图。GitHub 项目优先读取发布标签对应的 README 和发布说明。若只能获取默认分支 README，会标明来源。审核仅供人工决策参考，不会自动合并、拒绝或关闭 PR。缺少有效报告的主题标为“审核未完成”。
+审核使用校验过的 ZIP、市场描述和可用的预览图。GitHub 项目优先读取发布标签对应的 README 和发布说明。若只能获取默认分支 README，会标明来源。对于自动更新 PR（`bot/update-theme-releases`），若所有变更主题的审核结论均为“可接受”，工作流会自动以 Squash 方式合并；投稿 PR 及非“可接受”结果仅供人工决策参考，不会自动合并、拒绝或关闭。缺少有效报告的主题标为“审核未完成”。
 
 维护者可在 Actions 中手动运行 `Review Theme Packages`，使用默认分支并填写机器人 PR 编号。取消勾选 `publish` 可仅查看 Actions 汇总。模型使用组织或仓库的 `OPENAI_API_KEY`、`OPENAI_BASE_URL` 密钥和 `OPENAI_MODEL` 变量。
 
-The workflow reviews each changed package independently and updates one comment on the bot PR. It compares the verified ZIP with the catalog description, available preview, release notes and README. Document who receives data, what is sent and which remote features are enabled by default. Reviews are advisory and never merge or close PRs. Maintainers can rerun the workflow on the default branch with the PR number and clear `publish` to preview the report in Actions only.
+The workflow reviews each changed package independently and updates one comment on the bot PR. It compares the verified ZIP with the catalog description, available preview, release notes and README. Document who receives data, what is sent and which remote features are enabled by default. Release update PRs (`bot/update-theme-releases`) are automatically squash-merged only when every changed theme receives `🟢 可接受` and only `v1.json` is modified; submission PRs and non-passing reviews are never auto-merged or closed. Maintainers can rerun the workflow on the default branch with the PR number and clear `publish` to preview the report in Actions only.
 
 ```sh
 python3 -m unittest discover -s tests

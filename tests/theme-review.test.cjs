@@ -52,12 +52,19 @@ test("batch summary preserves valid results on partial failure", t => {
   fs.writeFileSync(path.join(dir, "theme-review-Demo", "report.json"), example("🟢 可接受"));
   const single = summary([target], dir, "url", "revision");
   assert.equal(single.incomplete, false);
+  assert.equal(single.allAcceptable, true);
   assert.doesNotMatch(single.body, /主要关注点/);
   const batch = summary([target, { ...target, short: "Missing" }], dir, "url", "revision");
   assert.equal(batch.incomplete, true);
+  assert.equal(batch.allAcceptable, false);
   assert.match(batch.body, /主要关注点/);
   assert.match(batch.body, /🟢 可接受/);
   assert.match(batch.body, /⚪ 审核未完成/);
+  fs.mkdirSync(path.join(dir, "theme-review-Second"));
+  fs.writeFileSync(path.join(dir, "theme-review-Second", "report.json"), example("🟢 可接受").replace("Demo", "Second"));
+  assert.equal(summary([target, { ...target, short: "Second" }], dir, "url", "revision").allAcceptable, true);
+  fs.writeFileSync(path.join(dir, "theme-review-Second", "report.json"), example("🟡 需要人工复核").replace("Demo", "Second"));
+  assert.equal(summary([target, { ...target, short: "Second" }], dir, "url", "revision").allAcceptable, false);
 });
 
 test("post once, update existing bot review, skip stale heads", async () => {

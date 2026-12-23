@@ -29,6 +29,7 @@ jobs:
       pull-requests: read
     outputs:
       head: ${{ steps.plan.outputs.head }}
+      head_ref: ${{ steps.plan.outputs.head_ref }}
       targets: ${{ steps.plan.outputs.targets }}
     steps:
       - uses: actions/checkout@v4
@@ -47,6 +48,7 @@ jobs:
             });
             const targets = plan(pull, context.payload.repository);
             core.setOutput("head", pull.head.sha);
+            core.setOutput("head_ref", pull.head.ref);
             core.setOutput("targets", JSON.stringify(targets));
 
   review:
@@ -115,7 +117,7 @@ jobs:
     if: ${{ !cancelled() && needs.plan.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
       pull-requests: write
       issues: write
     steps:
@@ -130,18 +132,29 @@ jobs:
         uses: actions/github-script@v7
         env:
           HEAD_SHA: ${{ needs.plan.outputs.head }}
+          HEAD_REF: ${{ needs.plan.outputs.head_ref }}
           TARGETS: ${{ needs.plan.outputs.targets }}
           PR_NUMBER: ${{ inputs.pull_request_number }}
           PUBLISH: ${{ inputs.publish }}
         with:
           script: |
-            const { summary, publish } = require('./scripts/theme-review.cjs');
+            const { summary, publish, mergeReleaseUpdate } = require('./scripts/theme-review.cjs');
             const runUrl = process.env.GITHUB_SERVER_URL + "/" + process.env.GITHUB_REPOSITORY + "/actions/runs/" + context.runId;
             const head = process.env.HEAD_SHA;
             const result = summary(JSON.parse(process.env.TARGETS), "reports", runUrl, head);
             await core.summary.addRaw(result.body).write();
             if (process.env.PUBLISH === "true") {
-              const posted = await publish(github, context, Number(process.env.PR_NUMBER), head, result.body, result.review);
-              if (!posted) core.info("PR closed or updated. Skipped stale review.");
+              const prNumber = Number(process.env.PR_NUMBER);
+              const posted = await publish(github, context, prNumber, head, result.body, result.review);
+              if (!posted) {
+                core.info("PR closed or updated. Skipped stale review.");
+              } else if (result.allAcceptable && process.env.HEAD_REF === "bot/update-theme-releases") {
+                const merged = await mergeReleaseUpdate(github, context, prNumber, head);
+                if (merged.merged) {
+                  core.info(`Auto-merged release update PR #${prNumber} (${merged.sha})`);
+                } else {
+                  core.warning(`Skipped auto-merge for PR #${prNumber}: ${merged.reason}`);
+                }
+              }
             }
             if (result.incomplete) core.setFailed("One or more theme reviews were missing or invalid");
