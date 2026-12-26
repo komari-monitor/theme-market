@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T22:57:27.821Z",
+  "updated_at": "2026-12-26T13:07:07.818Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -266,12 +266,12 @@
       "name": "Komari Emerald Insights · 翡翠洞察",
       "short": "emerald-insights",
       "description": "现代翡翠风格全功能监控主题：集成资源概览大盘、30天在线率、IP质量与流媒体/AI解锁一览（支持查看详细评分与能力）、流量重置趋势以及节点成本与续费分析。 / Modern emerald theme featuring Resource Insights, 30-day availability, IP quality & streaming unlock overview, traffic reset trends, and VPS cost/renewal analytics.",
-      "version": "2.2.3",
+      "version": "2.3.0",
       "author": "Chen017",
       "url": "https://github.com/Chen017/komari-theme-emerald-insights",
       "preview": "https://raw.githubusercontent.com/Chen017/komari-theme-emerald-insights/master/preview.png",
-      "download": "https://github.com/Chen017/komari-theme-emerald-insights/releases/download/v2.2.3/komari-theme-emerald-insights.zip",
-      "sha256": "bb8bd2618c9494e964ae5a956fabd3e15b366d2b3dff51910d084b9616de2ed7"
+      "download": "https://github.com/Chen017/komari-theme-emerald-insights/releases/download/v2.3.0/komari-theme-emerald-insights.zip",
+      "sha256": "69d2ef96ed5c3e2d4d13b300b7ccde86dfcd95f2d9696b8c18c995fcbacdc147"
     },
     {
       "name": "Glassmorphism Enhanced",
@@ -826,12 +826,12 @@
       "name": "Komari-Theme-Obsidian-Cosmos",
       "short": "obsidian-cosmos",
       "description": "A live atlas of server health, traffic, and latency.",
-      "version": "0.1.12",
+      "version": "0.1.13",
       "author": "Ported from Colex",
       "url": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos",
       "preview": "https://raw.githubusercontent.com/Waneko71/Komari-Theme-Obsidian-Cosmos/main/preview.png",
-      "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.12/Komari-Theme-Obsidian-Cosmos-0.1.12.zip",
-      "sha256": "4d4d29f618bb066a91778bef26a44e662b6e668cecb218e8492c4f7d021c3239"
+      "download": "https://github.com/Waneko71/Komari-Theme-Obsidian-Cosmos/releases/download/v0.1.13/Komari-Theme-Obsidian-Cosmos-0.1.13.zip",
+      "sha256": "3e8010225a2f557530bf805ec372afa0e3d2397439da86f245c8518166ad7ca3"
     },
     {
       "name": "Omarchy",
