@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T21:51:43.544Z",
+  "updated_at": "2026-12-28T10:20:58.196Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -1024,6 +1024,23 @@
       "preview": "https://raw.githubusercontent.com/Tron521/komari-theme-statuswall/main/theme/preview.png",
       "download": "https://github.com/Tron521/komari-theme-statuswall/releases/download/v2.6.6/StatusWall-2.6.6.zip",
       "sha256": "983d6faee8595cbf35d758cca899a9b6141fdc936fc90cbac3c2a051aed31132"
+    },
+    {
+      "name": {
+        "zh-CN": "StickyNote 手写便利贴",
+        "en": "StickyNote"
+      },
+      "short": "StickyNote",
+      "description": {
+        "zh-CN": "手写便利贴 / 手账桌板风格的 Komari 探针主题：方格纸桌板、和纸胶带便利贴卡片、马克笔圆环仪表与手绘风延迟条，默认跟随系统明暗切换，含节点详情便签浮层。",
+        "en": "Handwritten sticky-note & sketchbook desk theme for Komari Monitor: grid-paper desk, washi-taped sticky-note cards, marker ring gauges and hand-drawn latency bars, follow-system light/dark mode, and a taped notebook detail sheet."
+      },
+      "version": "1.0.1",
+      "author": "httkkzxxx",
+      "url": "https://github.com/httkkzxxx/komari-theme-stickynote",
+      "preview": "https://raw.githubusercontent.com/httkkzxxx/komari-theme-stickynote/main/preview.png",
+      "download": "https://github.com/httkkzxxx/komari-theme-stickynote/releases/download/v1.0.1/komari-theme-stickynote.zip",
+      "sha256": "234eeabea5e5529b2e357253f512bf2f70ad5526b795b8c004e6c66a5ad22d03"
     },
     {
       "name": "Timefall · 时间雨",
