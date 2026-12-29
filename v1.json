@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T01:10:35.377Z",
+  "updated_at": "2026-12-29T01:11:29.733Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -39,12 +39,12 @@
       "name": "Komari Animal Island",
       "short": "AnimalIsland",
       "description": "使用 Animal Island UI 构建的温暖游戏风简单的 Komari 监控主题。",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "author": "JeraldMaster",
       "url": "https://github.com/imbigbomb/komari-animal-island",
       "preview": "https://raw.githubusercontent.com/imbigbomb/komari-animal-island/main/preview.png",
-      "download": "https://github.com/imbigbomb/komari-animal-island/releases/download/v1.0.6/AnimalIsland-1.0.6.zip",
-      "sha256": "ec4b71cb8679e69919f1653f5ed8803881738e243b931cb6b38c6e8d0b749c13"
+      "download": "https://github.com/imbigbomb/komari-animal-island/releases/download/v1.0.7/AnimalIsland-1.0.7.zip",
+      "sha256": "5dc71cc52c573e153ca81068d3251676c279c085266c50195aa135c1c79ef1c3"
     },
     {
       "name": "镜界 · Aperture",
@@ -299,12 +299,12 @@
       "name": "Komari Glassmorphism",
       "short": "Glassmorphism",
       "description": "A Glassmorphism theme for Komari",
-      "version": "3.5.0",
+      "version": "3.5.1",
       "author": "sanrokamlan",
       "url": "https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism",
       "preview": "https://raw.githubusercontent.com/sanrokamlan-prog/komari-theme-Glassmorphism/refs/heads/main/docs/preview.png",
-      "download": "https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism/releases/download/v3.5.0/komari-theme-Glassmorphism-build-2d5ca08.zip",
-      "sha256": "5ab8ddf9baf620545f39e3670882e8aaf7db5a4c88a324b1a45cfbcd36b59e1d"
+      "download": "https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism/releases/download/v3.5.1/komari-theme-Glassmorphism-build-77c8f53.zip",
+      "sha256": "4d437fcd62ac62c90ee58974297ffce34ade2519da97eaa02c04f26884a79a40"
     },
     {
       "name": "Komari Glassmorphism Plus",
