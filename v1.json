@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T07:10:28.656Z",
+  "updated_at": "2026-12-30T19:34:12.617Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -83,12 +83,12 @@
       "name": "Atlas",
       "short": "Atlas",
       "description": "Atlas — Komari theme with independent reset schedules and native-currency node billing",
-      "version": "0.0.12",
+      "version": "0.0.13",
       "author": "MagnetOscar",
       "url": "https://github.com/MagnetOscar/Atlas",
       "preview": "https://raw.githubusercontent.com/MagnetOscar/Atlas/personal/main/docs/preview.png",
-      "download": "https://github.com/MagnetOscar/Atlas/releases/download/atlas-v0.0.12/komari-theme-Atlas-build-2d79d7f.zip",
-      "sha256": "fb5b3f9fae876b438c98bb0327772eac65a14bbb5c2732ab14cb814de05560ed"
+      "download": "https://github.com/MagnetOscar/Atlas/releases/download/atlas-v0.0.13/komari-theme-Atlas-build-be30531.zip",
+      "sha256": "15fdcfd99bfe791002e0bfeb3fc2956d03c2302e7a96a1eaf6db1d65fbadea48"
     },
     {
       "name": "亚托莉 · 我挚爱的服务器 / ATRI -My Dear Servers-",
