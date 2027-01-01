@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T19:53:39.619Z",
+  "updated_at": "2027-01-01T20:22:52.277Z",
   "themes": [
     {
       "name": "Adhesive Note",
@@ -938,6 +938,17 @@
       "preview": "https://raw.githubusercontent.com/YoungYannick/komari-theme-purcarte-plus/master/preview.png",
       "download": "https://github.com/YoungYannick/komari-theme-purcarte-plus/releases/download/v2026.08.20.1/komari-theme-purcarte-plus.zip",
       "sha256": "fd3dafbea8ab4e67dd5989007db0c68f5bc2d749716162bbb506870b40898479"
+    },
+    {
+      "name": "Purcarte Next",
+      "short": "PurcarteNext",
+      "description": "A frosted glass theme for Komari",
+      "version": "1.0.1",
+      "author": "mole404",
+      "url": "https://github.com/mole404/komari-theme-purcarte-next",
+      "preview": "https://raw.githubusercontent.com/mole404/komari-theme-purcarte-next/main/preview.png",
+      "download": "https://github.com/mole404/komari-theme-purcarte-next/releases/download/v1.0.1/komari-theme-purcarte-next.zip",
+      "sha256": "2ed52c04b66efa903d3dfb4aea4a4523beb5596ae65ba7ce0a38ef89098e227b"
     },
     {
       "name": {
